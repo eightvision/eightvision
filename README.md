@@ -58,7 +58,6 @@ full-stack/    data-pipelines/    python-tooling/    open-source/
       <p><sub>next.js · typescript · python · pocketbase · zod · playwright · docker</sub></p>
       <p>
         <a href="https://neetwork.pranv.me">live</a> ·
-        <a href="https://github.com/eightvision?tab=repositories">code</a>
       </p>
     </td>
     <td width="33%" valign="top">
