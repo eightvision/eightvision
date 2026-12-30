@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200" role="img" aria-label="r.bsod preview">
+  <style>
+    .bg { fill: #0d1117; }
+    .card-bg { fill: #121821; stroke: #f2f0ea; stroke-opacity: 0.16; stroke-width: 1; }
+    .frame { fill: none; stroke: #f2f0ea; stroke-opacity: 0.16; stroke-width: 1; }
+    .grid { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #f2f0ea; text-anchor: middle; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f2f0ea; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f2f0ea; }
+    .dot { fill: #f2f0ea; fill-opacity: 0.35; }
+    .pill { fill: #f2f0ea; fill-opacity: 0.08; stroke: #f2f0ea; stroke-opacity: 0.2; stroke-width: 0.75; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+</style>
+  <defs>
+    <clipPath id="c2"><rect x="1" y="1" width="398" height="198" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#c2)">
+    <rect width="400" height="200" class="bg"/>
+    <text x="8.3" y="11.3" class="grid" opacity="0.16">=</text>
+    <text x="25.0" y="11.3" class="grid" opacity="0.14">=</text>
+    <text x="41.7" y="11.3" class="grid" opacity="0.12">-</text>
+    <text x="58.3" y="11.3" class="grid" opacity="0.1">:</text>
+    <text x="75.0" y="11.3" class="grid" opacity="0.08">·</text>
+    <text x="91.7" y="11.3" class="grid" opacity="0.07">·</text>
+    <text x="108.3" y="11.3" class="grid" opacity="0.06">·</text>
+    <text x="125.0" y="11.3" class="grid" opacity="0.07">·</text>
+    <text x="141.7" y="11.3" class="grid" opacity="0.08">·</text>
+    <text x="158.3" y="11.3" class="grid" opacity="0.1">:</text>
+    <text x="175.0" y="11.3" class="grid" opacity="0.13">-</text>
+    <text x="191.7" y="11.3" class="grid" opacity="0.15">=</text>
+    <text x="208.3" y="11.3" class="grid" opacity="0.17">=</text>
+    <text x="225.0" y="11.3" class="grid" opacity="0.18">+</text>
+    <text x="241.7" y="11.3" class="grid" opacity="0.19">+</text>
+    <text x="258.3" y="11.3" class="grid" opacity="0.18">+</text>
+    <text x="275.0" y="11.3" class="grid" opacity="0.17">=</text>
+    <text x="291.7" y="11.3" class="grid" opacity="0.15">=</text>
+    <text x="308.3" y="11.3" class="grid" opacity="0.13">-</text>
+    <text x="325.0" y="11.3" class="grid" opacity="0.12">-</text>
+    <text x="341.7" y="11.3" class="grid" opacity="0.11">:</text>
+    <text x="358.3" y="11.3" class="grid" opacity="0.11">:</text>
+    <text x="375.0" y="11.3" class="grid" opacity="0.11">:</text>
+    <text x="391.7" y="11.3" class="grid" opacity="0.12">-</text>
+    <text x="8.3" y="28.0" class="grid" opacity="0.17">=</text>
+    <text x="25.0" y="28.0" class="grid" opacity="0.14">-</text>
+    <text x="41.7" y="28.0" class="grid" opacity="0.12">-</text>
+    <text x="58.3" y="28.0" class="grid" opacity="0.09">:</text>
+    <text x="75.0" y="28.0" class="grid" opacity="0.07">·</text>
+    <text x="91.7" y="28.0" class="grid" opacity="0.06">·</text>
+    <text x="108.3" y="28.0" class="grid" opacity="0.06">·</text>
+    <text x="125.0" y="28.0" class="grid" opacity="0.07">·</text>
+    <text x="141.7" y="28.0" class="grid" opacity="0.09">:</text>
+    <text x="158.3" y="28.0" class="grid" opacity="0.11">:</text>
+    <text x="175.0" y="28.0" class="grid" opacity="0.13">-</text>
+    <text x="191.7" y="28.0" class="grid" opacity="0.15">=</text>
+    <text x="208.3" y="28.0" class="grid" opacity="0.16">=</text>
+    <text x="225.0" y="28.0" class="grid" opacity="0.16">=</text>
+    <text x="241.7" y="28.0" class="grid" opacity="0.16">=</text>
+    <text x="258.3" y="28.0" class="grid" opacity="0.15">=</text>
+    <text x="275.0" y="28.0" class="grid" opacity="0.14">-</text>
+    <text x="291.7" y="28.0" class="grid" opacity="0.13">-</text>
+    <text x="308.3" y="28.0" class="grid" opacity="0.12">-</text>
+    <text x="325.0" y="28.0" class="grid" opacity="0.12">:</text>
+    <text x="341.7" y="28.0" class="grid" opacity="0.12">-</text>
+    <text x="358.3" y="28.0" class="grid" opacity="0.13">-</text>
+    <text x="375.0" y="28.0" class="grid" opacity="0.14">-</text>
+    <text x="391.7" y="28.0" class="grid" opacity="0.16">=</text>
+    <text x="8.3" y="44.7" class="grid" opacity="0.16">=</text>
+    <text x="25.0" y="44.7" class="grid" opacity="0.14">-</text>
+    <text x="41.7" y="44.7" class="grid" opacity="0.11">:</text>
+    <text x="58.3" y="44.7" class="grid" opacity="0.1">:</text>
+    <text x="75.0" y="44.7" class="grid" opacity="0.08">·</text>
+    <text x="91.7" y="44.7" class="grid" opacity="0.08">·</text>
+    <text x="108.3" y="44.7" class="grid" opacity="0.09">·</text>
+    <text x="125.0" y="44.7" class="grid" opacity="0.1">:</text>
+    <text x="141.7" y="44.7" class="grid" opacity="0.11">:</text>
+    <text x="158.3" y="44.7" class="grid" opacity="0.13">-</text>
+    <text x="175.0" y="44.7" class="grid" opacity="0.14">-</text>
+    <text x="191.7" y="44.7" class="grid" opacity="0.15">=</text>
+    <text x="208.3" y="44.7" class="grid" opacity="0.14">=</text>
+    <text x="225.0" y="44.7" class="grid" opacity="0.14">-</text>
+    <text x="241.7" y="44.7" class="grid" opacity="0.13">-</text>
+    <text x="258.3" y="44.7" class="grid" opacity="0.11">:</text>
+    <text x="275.0" y="44.7" class="grid" opacity="0.1">:</text>
+    <text x="291.7" y="44.7" class="grid" opacity="0.1">:</text>
+    <text x="308.3" y="44.7" class="grid" opacity="0.1">:</text>
+    <text x="325.0" y="44.7" class="grid" opacity="0.11">:</text>
+    <text x="341.7" y="44.7" class="grid" opacity="0.13">-</text>
+    <text x="358.3" y="44.7" class="grid" opacity="0.15">=</text>
+    <text x="375.0" y="44.7" class="grid" opacity="0.17">=</text>
+    <text x="391.7" y="44.7" class="grid" opacity="0.18">+</text>
+    <text x="8.3" y="61.3" class="grid" opacity="0.15">=</text>
+    <text x="25.0" y="61.3" class="grid" opacity="0.13">-</text>
+    <text x="41.7" y="61.3" class="grid" opacity="0.11">:</text>
+    <text x="58.3" y="61.3" class="grid" opacity="0.11">:</text>
+    <text x="75.0" y="61.3" class="grid" opacity="0.11">:</text>
+    <text x="91.7" y="61.3" class="grid" opacity="0.11">:</text>
+    <text x="108.3" y="61.3" class="grid" opacity="0.12">-</text>
+    <text x="125.0" y="61.3" class="grid" opacity="0.13">-</text>
+    <text x="141.7" y="61.3" class="grid" opacity="0.14">-</text>
+    <text x="158.3" y="61.3" class="grid" opacity="0.15">=</text>
+    <text x="175.0" y="61.3" class="grid" opacity="0.15">=</text>
+    <text x="191.7" y="61.3" class="grid" opacity="0.14">-</text>
+    <text x="208.3" y="61.3" class="grid" opacity="0.13">-</text>
+    <text x="225.0" y="61.3" class="grid" opacity="0.11">:</text>
+    <text x="241.7" y="61.3" class="grid" opacity="0.09">:</text>
+    <text x="258.3" y="61.3" class="grid" opacity="0.08">·</text>
+    <text x="275.0" y="61.3" class="grid" opacity="0.08">·</text>
+    <text x="291.7" y="61.3" class="grid" opacity="0.08">·</text>
+    <text x="308.3" y="61.3" class="grid" opacity="0.09">:</text>
+    <text x="325.0" y="61.3" class="grid" opacity="0.11">:</text>
+    <text x="341.7" y="61.3" class="grid" opacity="0.13">-</text>
+    <text x="358.3" y="61.3" class="grid" opacity="0.16">=</text>
+    <text x="375.0" y="61.3" class="grid" opacity="0.18">+</text>
+    <text x="391.7" y="61.3" class="grid" opacity="0.19">+</text>
+    <text x="8.3" y="78.0" class="grid" opacity="0.13">-</text>
+    <text x="25.0" y="78.0" class="grid" opacity="0.12">-</text>
+    <text x="41.7" y="78.0" class="grid" opacity="0.12">-</text>
+    <text x="58.3" y="78.0" class="grid" opacity="0.12">-</text>
+    <text x="75.0" y="78.0" class="grid" opacity="0.13">-</text>
+    <text x="91.7" y="78.0" class="grid" opacity="0.14">=</text>
+    <text x="108.3" y="78.0" class="grid" opacity="0.16">=</text>
+    <text x="125.0" y="78.0" class="grid" opacity="0.17">=</text>
+    <text x="141.7" y="78.0" class="grid" opacity="0.17">=</text>
+    <text x="158.3" y="78.0" class="grid" opacity="0.17">=</text>
+    <text x="175.0" y="78.0" class="grid" opacity="0.15">=</text>
+    <text x="191.7" y="78.0" class="grid" opacity="0.14">-</text>
+    <text x="208.3" y="78.0" class="grid" opacity="0.11">:</text>
+    <text x="225.0" y="78.0" class="grid" opacity="0.09">:</text>
+    <text x="241.7" y="78.0" class="grid" opacity="0.07">·</text>
+    <text x="258.3" y="78.0" class="grid" opacity="0.06">·</text>
+    <text x="275.0" y="78.0" class="grid" opacity="0.06">·</text>
+    <text x="291.7" y="78.0" class="grid" opacity="0.07">·</text>
+    <text x="308.3" y="78.0" class="grid" opacity="0.09">:</text>
+    <text x="325.0" y="78.0" class="grid" opacity="0.11">:</text>
+    <text x="341.7" y="78.0" class="grid" opacity="0.14">-</text>
+    <text x="358.3" y="78.0" class="grid" opacity="0.16">=</text>
+    <text x="375.0" y="78.0" class="grid" opacity="0.18">+</text>
+    <text x="391.7" y="78.0" class="grid" opacity="0.19">+</text>
+    <text x="8.3" y="94.7" class="grid" opacity="0.1">:</text>
+    <text x="25.0" y="94.7" class="grid" opacity="0.11">:</text>
+    <text x="41.7" y="94.7" class="grid" opacity="0.12">-</text>
+    <text x="58.3" y="94.7" class="grid" opacity="0.13">-</text>
+    <text x="75.0" y="94.7" class="grid" opacity="0.15">=</text>
+    <text x="91.7" y="94.7" class="grid" opacity="0.17">+</text>
+    <text x="108.3" y="94.7" class="grid" opacity="0.19">+</text>
+    <text x="125.0" y="94.7" class="grid" opacity="0.19">+</text>
+    <text x="141.7" y="94.7" class="grid" opacity="0.19">+</text>
+    <text x="158.3" y="94.7" class="grid" opacity="0.18">+</text>
+    <text x="175.0" y="94.7" class="grid" opacity="0.16">=</text>
+    <text x="191.7" y="94.7" class="grid" opacity="0.13">-</text>
+    <text x="208.3" y="94.7" class="grid" opacity="0.11">:</text>
+    <text x="225.0" y="94.7" class="grid" opacity="0.08">·</text>
+    <text x="241.7" y="94.7" class="grid" opacity="0.07">·</text>
+    <text x="258.3" y="94.7" class="grid" opacity="0.06">·</text>
+    <text x="275.0" y="94.7" class="grid" opacity="0.07">·</text>
+    <text x="291.7" y="94.7" class="grid" opacity="0.08">·</text>
+    <text x="308.3" y="94.7" class="grid" opacity="0.1">:</text>
+    <text x="325.0" y="94.7" class="grid" opacity="0.12">-</text>
+    <text x="341.7" y="94.7" class="grid" opacity="0.14">-</text>
+    <text x="358.3" y="94.7" class="grid" opacity="0.16">=</text>
+    <text x="375.0" y="94.7" class="grid" opacity="0.16">=</text>
+    <text x="391.7" y="94.7" class="grid" opacity="0.16">=</text>
+    <text x="8.3" y="111.3" class="grid" opacity="0.09">·</text>
+    <text x="25.0" y="111.3" class="grid" opacity="0.1">:</text>
+    <text x="41.7" y="111.3" class="grid" opacity="0.12">-</text>
+    <text x="58.3" y="111.3" class="grid" opacity="0.14">=</text>
+    <text x="75.0" y="111.3" class="grid" opacity="0.17">=</text>
+    <text x="91.7" y="111.3" class="grid" opacity="0.19">+</text>
+    <text x="108.3" y="111.3" class="grid" opacity="0.2">+</text>
+    <text x="125.0" y="111.3" class="grid" opacity="0.2">+</text>
+    <text x="141.7" y="111.3" class="grid" opacity="0.19">+</text>
+    <text x="158.3" y="111.3" class="grid" opacity="0.17">+</text>
+    <text x="175.0" y="111.3" class="grid" opacity="0.15">=</text>
+    <text x="191.7" y="111.3" class="grid" opacity="0.13">-</text>
+    <text x="208.3" y="111.3" class="grid" opacity="0.11">:</text>
+    <text x="225.0" y="111.3" class="grid" opacity="0.09">:</text>
+    <text x="241.7" y="111.3" class="grid" opacity="0.08">·</text>
+    <text x="258.3" y="111.3" class="grid" opacity="0.08">·</text>
+    <text x="275.0" y="111.3" class="grid" opacity="0.09">:</text>
+    <text x="291.7" y="111.3" class="grid" opacity="0.11">:</text>
+    <text x="308.3" y="111.3" class="grid" opacity="0.12">-</text>
+    <text x="325.0" y="111.3" class="grid" opacity="0.13">-</text>
+    <text x="341.7" y="111.3" class="grid" opacity="0.14">-</text>
+    <text x="358.3" y="111.3" class="grid" opacity="0.15">=</text>
+    <text x="375.0" y="111.3" class="grid" opacity="0.14">-</text>
+    <text x="391.7" y="111.3" class="grid" opacity="0.13">-</text>
+    <text x="8.3" y="128.0" class="grid" opacity="0.08">·</text>
+    <text x="25.0" y="128.0" class="grid" opacity="0.1">:</text>
+    <text x="41.7" y="128.0" class="grid" opacity="0.12">-</text>
+    <text x="58.3" y="128.0" class="grid" opacity="0.15">=</text>
+    <text x="75.0" y="128.0" class="grid" opacity="0.17">=</text>
+    <text x="91.7" y="128.0" class="grid" opacity="0.19">+</text>
+    <text x="108.3" y="128.0" class="grid" opacity="0.19">+</text>
+    <text x="125.0" y="128.0" class="grid" opacity="0.19">+</text>
+    <text x="141.7" y="128.0" class="grid" opacity="0.17">+</text>
+    <text x="158.3" y="128.0" class="grid" opacity="0.16">=</text>
+    <text x="175.0" y="128.0" class="grid" opacity="0.14">-</text>
+    <text x="191.7" y="128.0" class="grid" opacity="0.12">-</text>
+    <text x="208.3" y="128.0" class="grid" opacity="0.11">:</text>
+    <text x="225.0" y="128.0" class="grid" opacity="0.11">:</text>
+    <text x="241.7" y="128.0" class="grid" opacity="0.11">:</text>
+    <text x="258.3" y="128.0" class="grid" opacity="0.12">-</text>
+    <text x="275.0" y="128.0" class="grid" opacity="0.13">-</text>
+    <text x="291.7" y="128.0" class="grid" opacity="0.14">-</text>
+    <text x="308.3" y="128.0" class="grid" opacity="0.15">=</text>
+    <text x="325.0" y="128.0" class="grid" opacity="0.15">=</text>
+    <text x="341.7" y="128.0" class="grid" opacity="0.15">=</text>
+    <text x="358.3" y="128.0" class="grid" opacity="0.13">-</text>
+    <text x="375.0" y="128.0" class="grid" opacity="0.12">-</text>
+    <text x="391.7" y="128.0" class="grid" opacity="0.1">:</text>
+    <text x="8.3" y="144.7" class="grid" opacity="0.09">·</text>
+    <text x="25.0" y="144.7" class="grid" opacity="0.11">:</text>
+    <text x="41.7" y="144.7" class="grid" opacity="0.13">-</text>
+    <text x="58.3" y="144.7" class="grid" opacity="0.15">=</text>
+    <text x="75.0" y="144.7" class="grid" opacity="0.16">=</text>
+    <text x="91.7" y="144.7" class="grid" opacity="0.17">=</text>
+    <text x="108.3" y="144.7" class="grid" opacity="0.17">=</text>
+    <text x="125.0" y="144.7" class="grid" opacity="0.16">=</text>
+    <text x="141.7" y="144.7" class="grid" opacity="0.14">=</text>
+    <text x="158.3" y="144.7" class="grid" opacity="0.13">-</text>
+    <text x="175.0" y="144.7" class="grid" opacity="0.12">-</text>
+    <text x="191.7" y="144.7" class="grid" opacity="0.12">-</text>
+    <text x="208.3" y="144.7" class="grid" opacity="0.12">-</text>
+    <text x="225.0" y="144.7" class="grid" opacity="0.13">-</text>
+    <text x="241.7" y="144.7" class="grid" opacity="0.14">-</text>
+    <text x="258.3" y="144.7" class="grid" opacity="0.15">=</text>
+    <text x="275.0" y="144.7" class="grid" opacity="0.16">=</text>
+    <text x="291.7" y="144.7" class="grid" opacity="0.17">=</text>
+    <text x="308.3" y="144.7" class="grid" opacity="0.17">=</text>
+    <text x="325.0" y="144.7" class="grid" opacity="0.16">=</text>
+    <text x="341.7" y="144.7" class="grid" opacity="0.15">=</text>
+    <text x="358.3" y="144.7" class="grid" opacity="0.13">-</text>
+    <text x="375.0" y="144.7" class="grid" opacity="0.1">:</text>
+    <text x="391.7" y="144.7" class="grid" opacity="0.08">·</text>
+    <text x="8.3" y="161.3" class="grid" opacity="0.11">:</text>
+    <text x="25.0" y="161.3" class="grid" opacity="0.12">-</text>
+    <text x="41.7" y="161.3" class="grid" opacity="0.14">-</text>
+    <text x="58.3" y="161.3" class="grid" opacity="0.15">=</text>
+    <text x="75.0" y="161.3" class="grid" opacity="0.15">=</text>
+    <text x="91.7" y="161.3" class="grid" opacity="0.14">-</text>
+    <text x="108.3" y="161.3" class="grid" opacity="0.13">-</text>
+    <text x="125.0" y="161.3" class="grid" opacity="0.12">-</text>
+    <text x="141.7" y="161.3" class="grid" opacity="0.11">:</text>
+    <text x="158.3" y="161.3" class="grid" opacity="0.1">:</text>
+    <text x="175.0" y="161.3" class="grid" opacity="0.1">:</text>
+    <text x="191.7" y="161.3" class="grid" opacity="0.11">:</text>
+    <text x="208.3" y="161.3" class="grid" opacity="0.13">-</text>
+    <text x="225.0" y="161.3" class="grid" opacity="0.14">=</text>
+    <text x="241.7" y="161.3" class="grid" opacity="0.16">=</text>
+    <text x="258.3" y="161.3" class="grid" opacity="0.18">+</text>
+    <text x="275.0" y="161.3" class="grid" opacity="0.19">+</text>
+    <text x="291.7" y="161.3" class="grid" opacity="0.19">+</text>
+    <text x="308.3" y="161.3" class="grid" opacity="0.18">+</text>
+    <text x="325.0" y="161.3" class="grid" opacity="0.17">=</text>
+    <text x="341.7" y="161.3" class="grid" opacity="0.14">=</text>
+    <text x="358.3" y="161.3" class="grid" opacity="0.12">-</text>
+    <text x="375.0" y="161.3" class="grid" opacity="0.09">:</text>
+    <text x="391.7" y="161.3" class="grid" opacity="0.08">·</text>
+    <text x="8.3" y="178.0" class="grid" opacity="0.14">-</text>
+    <text x="25.0" y="178.0" class="grid" opacity="0.15">=</text>
+    <text x="41.7" y="178.0" class="grid" opacity="0.15">=</text>
+    <text x="58.3" y="178.0" class="grid" opacity="0.14">-</text>
+    <text x="75.0" y="178.0" class="grid" opacity="0.13">-</text>
+    <text x="91.7" y="178.0" class="grid" opacity="0.11">:</text>
+    <text x="108.3" y="178.0" class="grid" opacity="0.1">:</text>
+    <text x="125.0" y="178.0" class="grid" opacity="0.09">·</text>
+    <text x="141.7" y="178.0" class="grid" opacity="0.08">·</text>
+    <text x="158.3" y="178.0" class="grid" opacity="0.08">·</text>
+    <text x="175.0" y="178.0" class="grid" opacity="0.09">:</text>
+    <text x="191.7" y="178.0" class="grid" opacity="0.11">:</text>
+    <text x="208.3" y="178.0" class="grid" opacity="0.13">-</text>
+    <text x="225.0" y="178.0" class="grid" opacity="0.16">=</text>
+    <text x="241.7" y="178.0" class="grid" opacity="0.18">+</text>
+    <text x="258.3" y="178.0" class="grid" opacity="0.19">+</text>
+    <text x="275.0" y="178.0" class="grid" opacity="0.2">+</text>
+    <text x="291.7" y="178.0" class="grid" opacity="0.2">+</text>
+    <text x="308.3" y="178.0" class="grid" opacity="0.18">+</text>
+    <text x="325.0" y="178.0" class="grid" opacity="0.16">=</text>
+    <text x="341.7" y="178.0" class="grid" opacity="0.14">-</text>
+    <text x="358.3" y="178.0" class="grid" opacity="0.12">-</text>
+    <text x="375.0" y="178.0" class="grid" opacity="0.1">:</text>
+    <text x="391.7" y="178.0" class="grid" opacity="0.09">·</text>
+    <text x="8.3" y="194.7" class="grid" opacity="0.17">=</text>
+    <text x="25.0" y="194.7" class="grid" opacity="0.16">=</text>
+    <text x="41.7" y="194.7" class="grid" opacity="0.15">=</text>
+    <text x="58.3" y="194.7" class="grid" opacity="0.14">-</text>
+    <text x="75.0" y="194.7" class="grid" opacity="0.12">:</text>
+    <text x="91.7" y="194.7" class="grid" opacity="0.09">:</text>
+    <text x="108.3" y="194.7" class="grid" opacity="0.08">·</text>
+    <text x="125.0" y="194.7" class="grid" opacity="0.06">·</text>
+    <text x="141.7" y="194.7" class="grid" opacity="0.06">·</text>
+    <text x="158.3" y="194.7" class="grid" opacity="0.07">·</text>
+    <text x="175.0" y="194.7" class="grid" opacity="0.09">·</text>
+    <text x="191.7" y="194.7" class="grid" opacity="0.11">:</text>
+    <text x="208.3" y="194.7" class="grid" opacity="0.14">-</text>
+    <text x="225.0" y="194.7" class="grid" opacity="0.16">=</text>
+    <text x="241.7" y="194.7" class="grid" opacity="0.18">+</text>
+    <text x="258.3" y="194.7" class="grid" opacity="0.19">+</text>
+    <text x="275.0" y="194.7" class="grid" opacity="0.19">+</text>
+    <text x="291.7" y="194.7" class="grid" opacity="0.18">+</text>
+    <text x="308.3" y="194.7" class="grid" opacity="0.17">=</text>
+    <text x="325.0" y="194.7" class="grid" opacity="0.15">=</text>
+    <text x="341.7" y="194.7" class="grid" opacity="0.13">-</text>
+    <text x="358.3" y="194.7" class="grid" opacity="0.12">:</text>
+    <text x="375.0" y="194.7" class="grid" opacity="0.11">:</text>
+    <text x="391.7" y="194.7" class="grid" opacity="0.11">:</text>
+    <!-- Terminal wireframe -->
+    <rect x="28" y="24" width="344" height="152" rx="10" class="card-bg"/>
+    <circle cx="44" cy="39" r="3" class="dot"/>
+    <circle cx="55" cy="39" r="3" class="dot"/>
+    <circle cx="66" cy="39" r="3" class="dot"/>
+    <text x="358" y="42" class="mono" font-size="9" text-anchor="end" opacity="0.55">r.bsod · discord.py</text>
+    <line x1="28" y1="52" x2="372" y2="52" stroke="#f2f0ea" stroke-opacity="0.1"/>
+    <!-- Command lines -->
+    <text x="46" y="76" class="mono" font-size="10.5" opacity="0.9">&gt; /mod  automod &amp; server safety</text>
+    <text x="46" y="96" class="mono" font-size="10.5" opacity="0.72">&gt; /wiki live wikipedia lookup</text>
+    <text x="46" y="116" class="mono" font-size="10.5" opacity="0.72">&gt; /qr   instant qr generator</text>
+    <text x="46" y="136" class="mono" font-size="10.5" opacity="0.58">&gt; /meme async media compilation</text>
+    <line x1="46" y1="148" x2="354" y2="148" stroke="#f2f0ea" stroke-opacity="0.1"/>
+    <text x="46" y="164" class="mono pulse" font-size="9" opacity="0.65">● online · 10,000+ users · asyncio / aiohttp</text>
+  </g>
+  <rect x="1" y="1" width="398" height="198" rx="12" class="frame"/>
+</svg>
